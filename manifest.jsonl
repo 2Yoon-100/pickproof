@@ -439,3 +439,4 @@
 {"date": "2026-11-30", "file": "2026-11-30_1540.json", "sha256": "1022688fd6c79a699c2b9f4958036981da863d3bc5c412bef651e254ee434d87", "rules_version": "20261129.0d99f5dd"}
 {"date": "2026-11-30", "file": "2026-11-30_2140.json", "sha256": "a958059c5f6c3eb323657cb3c3c14b9c9672d9d5dc8aaaf18494b3bc5f41c67a", "rules_version": "20261130.78ca461e"}
 {"date": "2026-12-01", "file": "2026-12-01_0340.json", "sha256": "917b7d8e66829d4afe712513797ab80e9fdeca771970faf4ba1bb56a9a844398", "rules_version": "20261130.78ca461e"}
+{"date": "2026-12-01", "file": "2026-12-01_0940.json", "sha256": "fe468ccc46d47e17342b44d226d4cb7ddeee8cf7a58b7421805bcfe20778f6f9", "rules_version": "20261130.78ca461e"}
