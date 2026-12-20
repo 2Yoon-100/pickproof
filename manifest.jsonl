@@ -502,3 +502,4 @@
 {"date": "2026-12-20", "file": "2026-12-20_0340.json", "sha256": "2dc5aaa6df45bd70ff67188e07a4a7bb564b5c58c2c81a5ac0ad889919cc4509", "rules_version": "20261219.3a62ed79"}
 {"date": "2026-12-20", "file": "2026-12-20_0940.json", "sha256": "c4ef7e4b4e5ceecb237e981912f3e7697469ae7ab04a1cc9c6fed8f1be825130", "rules_version": "20261219.3a62ed79"}
 {"date": "2026-12-20", "file": "2026-12-20_1540.json", "sha256": "a5e72b9497b2a4094b51f79c007e01da132255d647635819905c55ba2333cef7", "rules_version": "20261219.3a62ed79"}
+{"date": "2026-12-21", "file": "2026-12-21_0340.json", "sha256": "e00e4f7db3c78d38acd9f2572fab0d16d77ff05b364b16c5f18db71e416ee823", "rules_version": "20261220.c676b63f"}
