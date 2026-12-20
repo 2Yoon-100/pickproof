@@ -500,3 +500,4 @@
 {"date": "2026-12-19", "file": "2026-12-19_1540.json", "sha256": "85d1952330b821a0e6027a58142d7018b4d6128ea3e8b7693bc040902f1e19a2", "rules_version": "20261218.2e80c31f"}
 {"date": "2026-12-19", "file": "2026-12-19_2140.json", "sha256": "da25ead2ab7c42cf6d0f16e91984af20f32741016a0d56764dc002cc8e31b77b", "rules_version": "20261219.3a62ed79"}
 {"date": "2026-12-20", "file": "2026-12-20_0340.json", "sha256": "2dc5aaa6df45bd70ff67188e07a4a7bb564b5c58c2c81a5ac0ad889919cc4509", "rules_version": "20261219.3a62ed79"}
+{"date": "2026-12-20", "file": "2026-12-20_0940.json", "sha256": "c4ef7e4b4e5ceecb237e981912f3e7697469ae7ab04a1cc9c6fed8f1be825130", "rules_version": "20261219.3a62ed79"}
