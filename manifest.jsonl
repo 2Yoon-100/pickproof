@@ -535,3 +535,4 @@
 {"date": "2026-12-30", "file": "2026-12-30_0340.json", "sha256": "7543b4413e5f6b3d91c80172b70543f23d7a7303e84cc6ac39bb9785f27c2082", "rules_version": "20261229.720d7eaf"}
 {"date": "2026-12-30", "file": "2026-12-30_0940.json", "sha256": "3c77fb9faa85b7b66a767bd0823e6d80b4f843b3b6b7507bb97831f452955c39", "rules_version": "20261229.720d7eaf"}
 {"date": "2026-12-30", "file": "2026-12-30_1540.json", "sha256": "69e8945c42f4c8cc97fff5f6bdb46ebde7acb79b19b7027f5f2ce6541f672225", "rules_version": "20261229.720d7eaf"}
+{"date": "2026-12-30", "file": "2026-12-30_2140.json", "sha256": "f2e2a9c1f76d64412f46b340efb6ce15f6c98537a4fc4f3ff11c15d0ea8db606", "rules_version": "20261230.683c74be"}
